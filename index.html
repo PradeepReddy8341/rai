@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cal">
+    <h1>Calculator</h1>
+    <input type="text" id="display">
+    <div class="button">
+    <button onclick="clearDisplay()" class="func_btn">c</button>
+    <button onclick="deletelast()" class="func_btn" >⩤</button>
+    <button onclick="appendvalue('/')" class="num_btn1">/</button>
+    <button onclick="appendvalue('*')" class="num_btn1">*</button>
+
+    <button onclick="appendvalue('7')" class="num_btn">7</button>
+    <button onclick="appendvalue('8')"  class="num_btn">8</button>
+    <button onclick="appendvalue('9')"  class="num_btn">9</button>
+    <button onclick="appendvalue('-')"  class="num_btn1">-</button>
+     
+    <button onclick="appendvalue('4')"  class="num_btn">4</button>
+    <button onclick="appendvalue('5')"  class="num_btn">5</button>
+    <button onclick="appendvalue('6')"  class="num_btn">6</button>
+    <button onclick="appendvalue('+')"  class="num_btn1">+</button>
+
+    <button onclick="appendvalue('1')"  class="num_btn">1</button>
+    <button onclick="appendvalue('2')"  class="num_btn">2</button>
+    <button onclick="appendvalue('3')"  class="num_btn">3</button>
+    <button onclick="cal_result()"  class="equal_btn">=</button>
+
+    <button onclick="appendvalue('0')"  class="num_btn" style="grid-column: span 2;">0</button>
+    <button onclick="appendvalue('.')"  class="num_btn">.</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
